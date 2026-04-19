@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<title>Fatima Veliyeva | Designer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0b0b0f;
+    color:white;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    radial-gradient(circle at 20% 20%, #ff00cc55, transparent 40%),
+    radial-gradient(circle at 80% 30%, #00ffff55, transparent 40%),
+    radial-gradient(circle at 50% 80%, #7a00ff55, transparent 40%);
+}
+
+.hero h1{
+    font-size:65px;
+    letter-spacing:2px;
+    text-shadow:0 0 20px #00ffff;
+}
+
+.hero p{
+    margin-top:10px;
+    opacity:0.8;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 12px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#00ffff;
+}
+
+/* SECTION */
+section{
+    padding:80px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+    color:#00ffff;
+    text-shadow:0 0 10px #00ffff;
+}
+
+/* ABOUT */
+.about{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    line-height:1.6;
+}
+
+/* GALLERY WOW STYLE */
+.gallery{
+    columns:3;
+    column-gap:15px;
+}
+
+.card{
+    break-inside:avoid;
+    margin-bottom:15px;
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card img{
+    width:100%;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.1);
+    filter:brightness(1.2);
+}
+
+.card p{
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    background:rgba(0,0,0,0.6);
+    padding:5px 10px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .gallery{columns:2;}
+}
+@media(max-width:600px){
+    .gallery{columns:1;}
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#888;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="#about">Haqqımda</a>
+<a href="#projects">Portfolio</a>
+<a href="#contact">Əlaqə</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>I AM FATIMA VELIYEVA</h1>
+    <p>Professional Designer | Creative Visual Artist</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>Haqqımda</h2>
+<div class="about">
+Mən Fatima Veliyeva. Dizayn, brend kimlik, web UI və kreativ vizual işlər hazırlayıram.
+Məqsədim sadə şeyləri “WOW effect” səviyyəsinə gətirməkdir.
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="projects">
+<h2>Portfolio Qalereyası</h2>
+
+<div class="gallery">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766">
+        <p>Modern UI Design</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+        <p>Creative Team Work</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1529336953121-a1d7c3f4b7c8">
+        <p>Brand Identity</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+        <p>Web Design Studio</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d">
+        <p>Logo Design Concept</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8">
+        <p>Creative Art Direction</p>
+    </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+</body>
+</html>
+<section id="projects">
+<h2>Layihələr</h2>
+
+<div class="gallery">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766">
+        <h3>Neon UI Design</h3>
+        <p>Mobil tətbiq üçün modern və interaktiv interface dizayn etdim.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+        <h3>Web Landing Page</h3>
+        <p>Brend üçün satış artıran landing page dizaynı hazırladım.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d">
+        <h3>Logo Identity</h3>
+        <p>Minimal və yadda qalan brend loqo konsepti yaratdım.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+        <h3>Creative Team Project</h3>
+        <p>Komanda ilə böyük vizual kampaniya üzərində işlədim.</p>
+    </div>
+
+</div>
+</section>
+<section id="contact">
+<h2>Əlaqə</h2>
+<div class="about">
+Email: fatima@example.com <br>
+Instagram: @fatima.design <br>
+Location: Azerbaijan
+</div>
+</section>
+
+<footer>
+© 2026 Fatima Veliyeva | Designer Portfolio
+</footer>
